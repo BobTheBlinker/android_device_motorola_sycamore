@@ -54,6 +54,11 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     SycamorePeripheralManager
 
+# ZUI Notes (com.zui.notes), vendor prebuilt (vendor/motorola/sycamore_row_5G/app/ZuiNotes, LFS)
+# -> /product/app. Presigned; handles ACTION_CREATE_NOTE (notes-role capable).
+PRODUCT_PACKAGES += \
+    ZuiNotes
+
 # Bluetooth profiles (stock system build.prop)
 PRODUCT_SYSTEM_PROPERTIES += \
     bluetooth.profile.a2dp.source.enabled=true \
