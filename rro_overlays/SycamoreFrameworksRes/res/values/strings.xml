@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Default Notes role holder (user-changeable in Settings > Default apps > Notes) -->
+    <string name="config_defaultNotes" translatable="false">com.zui.notes</string>
     <string name="config_displayLightSensorType">android.sensor.light</string>
     <string name="config_dozeComponent">com.android.dreams.alwaysondisplay/.AlwaysOnDisplay</string>
 </resources>

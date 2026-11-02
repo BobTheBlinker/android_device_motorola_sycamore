@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <bool name="config_dozeAfterScreenOff">true</bool>
+    <!-- Enable the default Notes role (Settings > Default apps > Notes) -->
+    <bool name="config_enableDefaultNotes">true</bool>
     <bool name="config_hearing_aid_profile_supported">true</bool>
     <bool name="config_powerDecoupleAutoSuspendModeFromDisplay">true</bool>
     <bool name="config_powerDecoupleInteractiveModeFromDisplay">true</bool>
