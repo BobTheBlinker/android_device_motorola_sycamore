@@ -4,4 +4,4 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/bliss_sycamore.mk
+    $(LOCAL_DIR)/lmodroid_sycamore.mk

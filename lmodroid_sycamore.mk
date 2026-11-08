@@ -25,10 +25,9 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/telephony_product.mk)
 $(call inherit-product, device/motorola/sycamore/device.mk)
 
 # EXPERIMENTAL until keyboard and pen support is tested
-BLISS_BUILDTYPE ?= EXPERIMENTAL
 
-# Inherit BlissROM configuration.
-$(call inherit-product, vendor/bliss/config/common_full_tablet.mk)
+# Inherit LMODroid configuration.
+$(call inherit-product, vendor/lmodroid/config/common_full_tablet.mk)
 
 # Maintainer Overlay
 PRODUCT_PACKAGE_OVERLAYS += $(LOCAL_PATH)/overlay
@@ -36,7 +35,7 @@ PRODUCT_PACKAGE_OVERLAYS += $(LOCAL_PATH)/overlay
 # MindTheGapps architecture 
 GAPPS_ARCH := arm64
 
-PRODUCT_NAME := bliss_sycamore
+PRODUCT_NAME := lmodroid_sycamore
 PRODUCT_DEVICE := sycamore
 PRODUCT_MANUFACTURER := Motorola
 PRODUCT_BRAND := Motorola

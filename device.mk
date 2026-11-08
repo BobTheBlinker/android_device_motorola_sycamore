@@ -45,12 +45,6 @@ PRODUCT_PACKAGES += \
     init.project.rc \
     init.sensor_2_0.rc
 
-# SmartDock desktop shell (cu.axel.smartdock), vendor prebuilt
-# (vendor/motorola/sycamore_row_5G/app/SmartDock, LFS). Presigned, privileged
-# -> /system_ext/priv-app/SmartDock; privapp allowlist -> /system_ext/etc/permissions.
-PRODUCT_PACKAGES += \
-    SmartDock \
-    cu.axel.smartdock-permissions
 
 # Keyboard folio and pen key layouts -> /vendor/usr/keylayout via init/Android.bp
 PRODUCT_PACKAGES += \
