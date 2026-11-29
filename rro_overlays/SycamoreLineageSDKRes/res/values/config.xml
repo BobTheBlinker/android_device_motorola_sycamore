@@ -1,0 +1,9 @@
+<resources>
+    <!-- Folio split/full-screen keys (MACRO_2/MACRO_1) -->
+    <string-array name="config_deviceKeyHandlerLibs" translatable="false">
+        <item>/system_ext/priv-app/SycamorePeripheralManager/SycamorePeripheralManager.apk</item>
+    </string-array>
+    <string-array name="config_deviceKeyHandlerClasses" translatable="false">
+        <item>org.lineageos.sycamoreperipheralmanager.KeyHandler</item>
+    </string-array>
+</resources>

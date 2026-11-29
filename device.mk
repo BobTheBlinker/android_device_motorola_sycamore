@@ -54,6 +54,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     SycamorePeripheralManager
 
+# Pen notes app (stock ZUI Notes; works standalone on Bliss)
+PRODUCT_PACKAGES += \
+    ZuiNotes
+
 # Bluetooth profiles (stock system build.prop)
 PRODUCT_SYSTEM_PROPERTIES += \
     bluetooth.profile.a2dp.source.enabled=true \
@@ -76,6 +80,7 @@ PRODUCT_PACKAGES += \
     SycamoreCellBroadcastRes \
     SycamoreFrameworksRes \
     SycamoreFrameworksResExt \
+    SycamoreLineageSDKRes \
     SycamoreSettingsProviderRes \
     SycamoreWifiRes
 

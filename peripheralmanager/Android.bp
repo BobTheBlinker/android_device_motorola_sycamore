@@ -22,4 +22,10 @@ android_app {
         "androidx.core_core",
         "androidx.preference_preference",
     ],
+
+    // KeyHandler is loaded by name from system_server (config_deviceKeyHandlerClasses);
+    // nothing in the app references it, so R8 would strip it.
+    optimize: {
+        enabled: false,
+    },
 }
