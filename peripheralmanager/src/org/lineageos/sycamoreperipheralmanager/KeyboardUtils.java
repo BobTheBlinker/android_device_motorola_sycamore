@@ -18,9 +18,10 @@ import java.util.HashSet;
 import java.util.Set;
 
 /**
- * Tracks the keyboard folio (USB HID, 0x17ef:0x61ba), which appears on dock and
- * disappears on undock / fold-to-tablet. Phase 0: just logs connect/disconnect
- * and exposes a presence query for the Settings page.
+ * Tracks the keyboard folio (pogo pins via the lenovo,lenovo_keyboard platform
+ * driver, 0x17ef:0x61ba), which appears on dock and disappears on undock /
+ * fold-to-tablet. Logs connect/disconnect, exposes a presence query for the
+ * Settings page, and asks MuteLedController to resync the folio LEDs on attach.
  */
 public final class KeyboardUtils {
 
@@ -74,6 +75,8 @@ public final class KeyboardUtils {
             if (isKeyboard(sInputManager, id)) {
                 sKnownIds.add(id);
                 Log.i(TAG, "Keyboard folio connected (device " + id + ")");
+                // The folio MCU forgets LED state on detach; restore it.
+                MuteLedController.onKeyboardConnected();
             }
         }
 

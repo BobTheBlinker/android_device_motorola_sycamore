@@ -25,5 +25,6 @@ public class BootCompletedReceiver extends BroadcastReceiver {
         Log.i(TAG, "Boot completed; starting peripheral listeners");
         PenUtils.setup(context);
         KeyboardUtils.setup(context);
+        MuteLedController.start(context);
     }
 }

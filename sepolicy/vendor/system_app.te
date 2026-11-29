@@ -1,0 +1,4 @@
+
+# SycamorePeripheralManager: folio mute LEDs (keyboard_status, cmds 1-4)
+allow system_app sysfs_kb:dir search;
+allow system_app sysfs_kb:file rw_file_perms;
