@@ -24,8 +24,6 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/telephony_product.mk)
 # Inherit from the device tree.
 $(call inherit-product, device/motorola/sycamore/device.mk)
 
-# EXPERIMENTAL until keyboard and pen support is tested
-BLISS_BUILDTYPE ?= EXPERIMENTAL
 
 # Inherit BlissROM configuration.
 $(call inherit-product, vendor/bliss/config/common_full_tablet.mk)
