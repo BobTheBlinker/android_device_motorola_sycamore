@@ -2,4 +2,5 @@
 <resources>
     <string name="config_displayLightSensorType">android.sensor.light</string>
     <string name="config_dozeComponent">com.android.dreams.alwaysondisplay/.AlwaysOnDisplay</string>
+    <string name="config_defaultNotes" translatable="false">com.zui.notes</string>
 </resources>

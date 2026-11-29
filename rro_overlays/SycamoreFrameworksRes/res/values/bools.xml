@@ -7,4 +7,5 @@
     <bool name="config_showNavigationBar">true</bool>
     <bool name="config_supportsCamToggle">true</bool>
     <bool name="config_supportsMicToggle">true</bool>
+    <bool name="config_enableDefaultNotes">true</bool>
 </resources>

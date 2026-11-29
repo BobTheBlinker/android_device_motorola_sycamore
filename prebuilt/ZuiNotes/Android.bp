@@ -1,0 +1,8 @@
+android_app_import {
+    name: "ZuiNotes",
+    apk: "ZuiNotes.apk",
+    presigned: true,
+    preprocessed: true,
+    product_specific: true,
+    dex_preopt: { enabled: false },
+}
