@@ -239,7 +239,7 @@ blob_fixups: blob_fixups_user_type = {
 }  # fmt: skip
 
 module = ExtractUtilsModule(
-    'sycamore_row_5G',
+    'sycamore',
     'motorola',
     blob_fixups=blob_fixups,
     lib_fixups=lib_fixups,

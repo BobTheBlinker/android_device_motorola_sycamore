@@ -125,4 +125,4 @@ DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/configs/vintf/manifest.xml
 DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += $(DEVICE_PATH)/configs/vintf/framework_compatibility_matrix.xml
 
 # Inherit the proprietary files
-include vendor/motorola/sycamore_row_5G/BoardConfigVendor.mk
+include vendor/motorola/sycamore/BoardConfigVendor.mk

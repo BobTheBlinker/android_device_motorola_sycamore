@@ -1,0 +1,37 @@
+=== /sys/devices/platform/soc/soc:lenovo_kb
+total 0
+drwxr-xr-x   4 root   root      0 2026-11-26 23:51 .
+drwxr-xr-x 353 root   root      0 2026-11-26 23:51 ..
+-rw-r--r--   1 root   root   4096 2026-11-26 23:53 debug_log
+lrwxrwxrwx   1 root   root      0 2026-11-26 23:53 driver -> ../../../../bus/platform/drivers/lenovo,lenovo_keyboard
+-rw-r--r--   1 root   root   4096 2026-11-26 23:53 driver_override
+-rw-r--r--   1 root   root   4096 2026-11-26 23:53 kb_connect_status
+-rw-r--r--   1 root   root   4096 2026-11-26 23:53 kb_hall_status
+-rw-r--r--   1 root   root   4096 2026-11-26 23:53 kb_power_status
+-rw-rw----   1 system system 4096 2026-11-26 23:51 keyboard_status
+-r--r--r--   1 root   root   4096 2026-11-26 23:53 modalias
+lrwxrwxrwx   1 root   root      0 2026-11-26 23:53 of_node -> ../../../../firmware/devicetree/base/soc/lenovo_kb
+drwxr-xr-x   2 root   root      0 2026-11-26 23:53 power
+lrwxrwxrwx   1 root   root      0 2026-11-26 23:53 subsystem -> ../../../../bus/platform
+lrwxrwxrwx   1 root   root      0 2026-11-26 23:53 supplier:platform:10005000.pinctrl -> ../../../virtual/devlink/platform:10005000.pinctrl--platform:soc:lenovo_kb
+-rw-r--r--   1 root   root   4096 2026-11-26 23:53 tx_mode
+-rw-r--r--   1 root   root   4096 2026-11-26 23:53 uevent
+drwxr-xr-x   3 root   root      0 2026-11-26 23:52 wakeup
+=== readable attrs
+debug_log = state:disabled
+driver_override = (null)
+kb_connect_status = 1
+kb_hall_status = 0
+kb_power_status = 1
+keyboard_status = status:0x 3
+modalias = of:Nlenovo_kbT(null)Clenovo,lenovo_keyboard
+tx_mode = 
+uevent = DRIVER=lenovo,lenovo_keyboard
+OF_NAME=lenovo_kb
+OF_FULLNAME=/soc/lenovo_kb
+OF_COMPATIBLE_0=lenovo,lenovo_keyboard
+OF_COMPATIBLE_N=1
+MODALIAS=of:Nlenovo_kbT(null)Clenovo,lenovo_keyboard
+=== module
+lrwxrwxrwx 1 root root 0 2026-11-26 23:53 /sys/bus/platform/drivers/lenovo,lenovo_keyboard/module -> ../../../../module/lenovo_keyboard
+/sys/module/lenovo_keyboard

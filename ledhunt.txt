@@ -1,0 +1,95 @@
+=== leds
+total 0
+drwxr-xr-x   2 root root 0 2026-11-26 23:51 .
+drwxr-xr-x 131 root root 0 2026-11-26 23:51 ..
+lrwxrwxrwx   1 root root 0 2026-11-26 23:51 blue -> ../../devices/platform/soc/soc:leds/leds/blue
+lrwxrwxrwx   1 root root 0 2026-11-26 23:51 green -> ../../devices/platform/soc/soc:leds/leds/green
+lrwxrwxrwx   1 root root 0 2026-11-26 23:53 input6::capslock -> ../../devices/virtual/input/input6/input6::capslock
+lrwxrwxrwx   1 root root 0 2026-11-26 23:51 lcd-backlight -> ../../devices/platform/soc/soc:mtk_leds/leds/lcd-backlight
+lrwxrwxrwx   1 root root 0 2026-11-26 23:51 red -> ../../devices/platform/soc/soc:leds/leds/red
+lrwxrwxrwx   1 root root 0 2026-11-26 23:51 vibrator -> ../../devices/platform/soc/soc:regulator-vibrator/leds/vibrator
+=== input names
+/sys/class/input/input0: mtk-pmic-keys
+/sys/class/input/input1: mtk-kpd
+/sys/class/input/input2: himax-touchscreen
+/sys/class/input/input3: lenovo-stylus
+/sys/class/input/input4: mt6835-mt6377 Headset Jack
+/sys/class/input/input5: hall_irq
+/sys/class/input/input6: Lenovo Keyboard Pack For Yoga Tab Keyboard
+/sys/class/input/input7: Lenovo Keyboard Pack For Yoga Tab Touchpad
+=== kbd device dir
+kbd=/sys/class/input/input6
+total 0
+drwxr-xr-x 7 root root    0 2026-11-26 23:53 .
+drwxr-xr-x 7 root root    0 2026-11-26 23:52 ..
+drwxr-xr-x 2 root root    0 2026-11-26 23:53 capabilities
+drwxr-xr-x 3 root root    0 2026-11-26 23:53 event6
+drwxr-xr-x 2 root root    0 2026-11-26 23:53 id
+-rw-r--r-- 1 root root 4096 2026-11-26 23:53 inhibited
+drwxr-xr-x 3 root root    0 2026-11-26 23:53 input6::capslock
+-r--r--r-- 1 root root 4096 2026-11-26 23:53 modalias
+-r--r--r-- 1 root root 4096 2026-11-26 23:53 name
+-r--r--r-- 1 root root 4096 2026-11-26 23:53 phys
+drwxr-xr-x 2 root root    0 2026-11-26 23:53 power
+-r--r--r-- 1 root root 4096 2026-11-26 23:53 properties
+lrwxrwxrwx 1 root root    0 2026-11-26 23:53 subsystem -> ../../../../class/input
+-rw-r--r-- 1 root root 4096 2026-11-26 23:53 uevent
+-r--r--r-- 1 root root 4096 2026-11-26 23:53 uniq
+=== mic/mute/led sysfs (non-audio)
+/sys/kernel/tracing/dynamic_events
+/sys/kernel/tracing/instances/wifi/events/f2fs/f2fs_replace_atomic_write_block
+/sys/kernel/tracing/instances/wifi/events/cfg80211/cfg80211_michael_mic_failure
+/sys/kernel/tracing/instances/wifi/events/task_turbo/turbo_rtmutex_prepare_setprio
+/sys/kernel/tracing/instances/mmstat/events/f2fs/f2fs_replace_atomic_write_block
+/sys/kernel/tracing/instances/mmstat/events/cfg80211/cfg80211_michael_mic_failure
+/sys/kernel/tracing/instances/mmstat/events/task_turbo/turbo_rtmutex_prepare_setprio
+/sys/kernel/tracing/events/task_turbo/turbo_rtmutex_prepare_setprio
+/sys/kernel/tracing/events/cfg80211/cfg80211_michael_mic_failure
+/sys/kernel/tracing/events/f2fs/f2fs_replace_atomic_write_block
+/sys/kernel/clk_buf/clk_buf_pmic
+/sys/class/devlink/regulator:regulator.45--platform:pmic-oc-debug
+/sys/class/devlink/regulator:regulator.35--platform:pmic-oc-debug
+/sys/class/devlink/regulator:regulator.25--platform:pmic-oc-debug
+/sys/class/devlink/regulator:regulator.33--platform:pmic-oc-debug
+/sys/class/devlink/regulator:regulator.41--platform:pmic-oc-debug
+/sys/class/devlink/regulator:regulator.48--platform:pmic-oc-debug
+/sys/class/devlink/regulator:regulator.38--platform:pmic-oc-debug
+/sys/class/devlink/regulator:regulator.28--platform:pmic-oc-debug
+/sys/class/devlink/regulator:regulator.36--platform:pmic-oc-debug
+/sys/class/devlink/regulator:regulator.26--platform:pmic-oc-debug
+/sys/class/devlink/regulator:regulator.34--platform:pmic-oc-debug
+/sys/class/devlink/platform:1f000000.syscon--platform:1f001000.mdp-mutex0
+/sys/class/devlink/regulator:regulator.42--platform:pmic-oc-debug
+/sys/class/devlink/regulator:regulator.14--platform:pmic-oc-debug
+/sys/class/devlink/regulator:regulator.40--platform:pmic-oc-debug
+/sys/class/devlink/regulator:regulator.39--platform:pmic-oc-debug
+/sys/class/devlink/regulator:regulator.29--platform:pmic-oc-debug
+/sys/class/devlink/platform:14000000.syscon--platform:14001000.disp_mutex
+/sys/class/devlink/regulator:regulator.47--platform:pmic-oc-debug
+/sys/class/devlink/regulator:regulator.37--platform:pmic-oc-debug
+/sys/class/devlink/platform:mt6377-auxadc--platform:mtk-dynamic-loading-throttling
+/sys/class/devlink/regulator:regulator.27--platform:pmic-oc-debug
+/sys/devices/platform/reg-dummy/regulator/regulator.0/mmdvfs-debug-vmm-pmic
+/sys/devices/platform/reg-dummy/regulator/regulator.0/requested_microamps
+/sys/devices/platform/pmic-oc-debug
+/sys/devices/platform/soc/14001000.disp_mutex
+/sys/devices/platform/soc/1c00f000.dvfsrc/regulator/regulator.2/requested_microamps
+/sys/devices/platform/soc/1c00f000.dvfsrc/regulator/regulator.2/max_microvolts
+/sys/devices/platform/soc/1c00f000.dvfsrc/regulator/regulator.2/min_microvolts
+=== pogo/keyboard drivers
+/sys/bus/serio/drivers/atkbd
+/sys/bus/serio/drivers/atkbd/uevent
+/sys/bus/serio/drivers/atkbd/bind
+/sys/bus/serio/drivers/atkbd/description
+/sys/bus/serio/drivers/atkbd/unbind
+/sys/bus/serio/drivers/atkbd/bind_mode
+/sys/bus/platform/drivers/lenovo,lenovo_keyboard
+/sys/bus/platform/drivers/lenovo,lenovo_keyboard/uevent
+/sys/bus/platform/drivers/lenovo,lenovo_keyboard/bind
+/sys/bus/platform/drivers/lenovo,lenovo_keyboard/soc:lenovo_kb
+/sys/bus/platform/drivers/lenovo,lenovo_keyboard/unbind
+/sys/bus/platform/drivers/lenovo,lenovo_keyboard/module
+/sys/bus/i2c/drivers/ir-kbd-i2c
+/sys/bus/i2c/drivers/ir-kbd-i2c/uevent
+/sys/bus/i2c/drivers/ir-kbd-i2c/bind
+/sys/bus/i2c/drivers/ir-kbd-i2c/unbind

@@ -85,4 +85,4 @@ PRODUCT_COPY_FILES += \
 
 
 # Inherit the proprietary files
-$(call inherit-product, vendor/motorola/sycamore_row_5G/sycamore_row_5G-vendor.mk)
+$(call inherit-product, vendor/motorola/sycamore/sycamore-vendor.mk)
